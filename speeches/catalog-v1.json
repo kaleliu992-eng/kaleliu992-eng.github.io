@@ -2,6 +2,67 @@
   "version": 1,
   "weeks": [
     {
+      "week": "2026-12-07",
+      "speeches": [
+        {
+          "id": "fed-cook20260928a",
+          "title": "An Update on AI and the Economy",
+          "speaker": "Governor Lisa D. Cook",
+          "date": "2026-09-28",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/cook20260928a.htm",
+          "epub": "fed-cook20260928a.epub"
+        },
+        {
+          "id": "fed-barr20260923a",
+          "title": "A Long-Term View on the Costs of Shelter",
+          "speaker": "Governor Michael S. Barr",
+          "date": "2026-09-23",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/barr20260923a.htm",
+          "epub": "fed-barr20260923a.epub"
+        },
+        {
+          "id": "fed-jefferson20260922a",
+          "title": "Discount Window Modernization and Treasury Market Functioning",
+          "speaker": "Vice Chair Philip N. Jefferson",
+          "date": "2026-09-22",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/jefferson20260922a.htm",
+          "epub": "fed-jefferson20260922a.epub"
+        },
+        {
+          "id": "fed-bowman20260918b",
+          "title": "Initial Findings from Independent Review of Silicon Valley Bank",
+          "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+          "date": "2026-09-18",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20260918b.htm",
+          "epub": "fed-bowman20260918b.epub"
+        },
+        {
+          "id": "fed-bowman20260918a",
+          "title": "The Final Chapter on Modernizing Bank Regulatory Stress Testing",
+          "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+          "date": "2026-09-18",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20260918a.htm",
+          "epub": "fed-bowman20260918a.epub"
+        },
+        {
+          "id": "fed-waller20260903a",
+          "title": "The Economic Outlook and Some Comments on My Policy Communication",
+          "speaker": "Governor Christopher J. Waller",
+          "date": "2026-09-03",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/waller20260903a.htm",
+          "epub": "fed-waller20260903a.epub"
+        },
+        {
+          "id": "fed-barr20260901a",
+          "title": "Unlocking Opportunities for Workers and Entrepreneurs with a Criminal Record",
+          "speaker": "Governor Michael S. Barr",
+          "date": "2026-09-01",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/barr20260901a.htm",
+          "epub": "fed-barr20260901a.epub"
+        }
+      ]
+    },
+    {
       "week": "2026-11-30",
       "speeches": [
         {
