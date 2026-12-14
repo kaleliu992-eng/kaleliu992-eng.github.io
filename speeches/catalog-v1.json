@@ -2,6 +2,67 @@
   "version": 1,
   "weeks": [
     {
+      "week": "2026-12-14",
+      "speeches": [
+        {
+          "id": "fed-cook20261211a",
+          "title": "Continuous Improvement in Financial Stability Analysis",
+          "speaker": "Governor Lisa D. Cook",
+          "date": "2026-12-11",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+          "epub": "fed-cook20261211a.epub"
+        },
+        {
+          "id": "fed-warsh20260828a",
+          "title": "In Our Time",
+          "speaker": "Chairman Kevin Warsh",
+          "date": "2026-08-28",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm",
+          "epub": "fed-warsh20260828a.epub"
+        },
+        {
+          "id": "fed-cook20260805a",
+          "title": "Outlook for the U.S. and Alaskan Economies",
+          "speaker": "Governor Lisa D. Cook",
+          "date": "2026-08-05",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/cook20260805a.htm",
+          "epub": "fed-cook20260805a.epub"
+        },
+        {
+          "id": "fed-jefferson20260716a",
+          "title": "Navigating Economic Shocks: A Monetary Policymaker’s Perspective",
+          "speaker": "Vice Chair Philip N. Jefferson",
+          "date": "2026-07-16",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/jefferson20260716a.htm",
+          "epub": "fed-jefferson20260716a.epub"
+        },
+        {
+          "id": "fed-cook20260715a",
+          "title": "Economic Outlook",
+          "speaker": "Governor Lisa D. Cook",
+          "date": "2026-07-15",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/cook20260715a.htm",
+          "epub": "fed-cook20260715a.epub"
+        },
+        {
+          "id": "fed-bowman20260714a",
+          "title": "Responsible Innovation and Financial Inclusion",
+          "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+          "date": "2026-07-14",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20260714a.htm",
+          "epub": "fed-bowman20260714a.epub"
+        },
+        {
+          "id": "fed-barr20260714a",
+          "title": "Will Artificial Intelligence Broadly Raise Living Standards or Drive Income and Wealth Inequality?",
+          "speaker": "Governor Michael S. Barr",
+          "date": "2026-07-14",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/barr20260714a.htm",
+          "epub": "fed-barr20260714a.epub"
+        }
+      ]
+    },
+    {
       "week": "2026-12-07",
       "speeches": [
         {
